@@ -1,0 +1,90 @@
+/* main.css — Premium mashina sotib olish sayti */
+
+/* Reset & base */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { height: 100%; font-family: 'Inter', sans-serif; background: linear-gradient(180deg, #f6fdfb, #f3fbff 40%); color: #052427; scroll-behavior: smooth; line-height: 1.5; }
+a { text-decoration: none; color: inherit; }
+ul { list-style: none; }
+img { max-width: 100%; display: block; border-radius: 12px; }
+
+/* Variables */
+:root {
+  --accent: #0fa58a;
+  --accent2: #0284c7;
+  --muted: #6b7280;
+  --card: #fff;
+  --radius: 14px;
+  --shadow: 0 12px 40px rgba(2,6,23,0.08);
+  --container: 1200px;
+  --glass: rgba(255,255,255,0.6);
+}
+
+/* Wrap */
+.wrap { max-width: var(--container); margin: 0 auto; padding: 24px; }
+
+/* Header */
+.header { position: sticky; top: 0; z-index: 60; background: linear-gradient(90deg, var(--accent), var(--accent2)); box-shadow: 0 6px 18px rgba(2,6,23,0.08); }
+.header-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 0; }
+.brand { font-weight: 800; color: #fff; font-size: 1.2rem; }
+.brand .accent { color: #eafff5; }
+.nav { display: flex; gap: 12px; align-items: center; }
+.nav a { color: #fff; padding: 8px 12px; border-radius: 10px; font-weight: 600; transition: 0.2s; }
+.nav a:hover { background: rgba(255,255,255,0.08); transform: translateY(-2px); }
+.nav .btn { padding: 8px 12px; }
+.nav-toggle { display: none; background: transparent; border: 1px solid rgba(255,255,255,0.12); color: #fff; padding: 8px 10px; border-radius: 10px; cursor: pointer; }
+
+/* Hero */
+.hero { position: relative; overflow: hidden; border-bottom-left-radius: 28px; border-bottom-right-radius: 28px; margin-bottom: 24px; }
+.hero-bg { position: absolute; inset: 0; background: radial-gradient(circle at 10% 20%, rgba(15,165,138,0.08), transparent 12%), radial-gradient(circle at 90% 80%, rgba(2,132,199,0.06), transparent 15%); pointer-events: none; }
+.hero-inner { display: grid; grid-template-columns: 1fr 500px; gap: 24px; align-items: center; padding: 56px 24px; }
+.hero-left h1 { font-size: 2rem; margin-bottom: 12px; color: #053633; }
+.lead { color: var(--muted); margin-bottom: 18px; }
+.hero-cta { display: flex; gap: 12px; flex-wrap: wrap; }
+.hero-photo { width: 100%; height: 420px; object-fit: cover; border-radius: 18px; box-shadow: var(--shadow); border: 6px solid rgba(255,255,255,0.6); }
+
+/* Buttons */
+.btn { background: var(--accent); color: #fff; border: none; padding: 10px 14px; border-radius: 12px; font-weight: 700; cursor: pointer; transition: 0.3s; }
+.btn:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(2,6,23,0.2); }
+.btn.outline { background: transparent; border: 2px solid var(--accent); color: var(--accent); }
+.btn.outline:hover { background: var(--accent); color: #fff; }
+
+/* Sections */
+.section { padding: 48px 24px; }
+.section.alt { background: linear-gradient(180deg, #fbfffe, #ffffff); }
+.section-title { font-size: 1.4rem; margin-bottom: 8px; }
+.section-sub { color: var(--muted); margin-bottom: 18px; }
+
+/* Grid */
+.grid { display: grid; gap: 18px; }
+.cars-grid { grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+
+/* Cards */
+.card { padding: 16px; border-radius: var(--radius); background: var(--card); box-shadow: var(--shadow); transition: 0.3s; }
+.card:hover { transform: translateY(-6px) scale(1.02); }
+.car h3 { margin-top: 12px; margin-bottom: 6px; }
+.car p { color: var(--muted); margin-bottom: 10px; }
+
+/* Forms */
+.form { display: block; }
+.form label { display: block; margin-bottom: 12px; font-weight: 700; color: #073532; }
+.form input, .form textarea, .form select { width: 100%; padding: 10px; border-radius: 10px; border: 1px solid #e6eef2; font-size: 0.95rem; margin-top: 6px; background: #fff; }
+.form-actions { display: flex; gap: 12px; margin-top: 8px; }
+.form-feedback { margin-top: 12px; padding: 10px; border-radius: 10px; display: block; }
+.form-feedback.success { background: #ecfdf5; color: #065f46; }
+.form-feedback.error { background: #fff1f2; color: #9f1239; }
+
+/* Footer */
+.footer { padding: 30px 24px; background: transparent; text-align: center; }
+.muted { color: var(--muted); }
+.tiny { font-size: 0.85rem; }
+
+/* Responsive */
+@media(max-width:768px) {
+  .hero-inner { grid-template-columns: 1fr; }
+  .hero-photo { height: 300px; margin-top: 24px; }
+  .cars-grid { grid-template-columns: 1fr; }
+  .nav-toggle { display: block; }
+  .nav { position: absolute; top: 64px; right: 0; background: var(--accent); flex-direction: column; padding: 12px; display: none; }
+  .nav.open { display: flex; }
+  .nav a { color: #fff; margin-bottom: 8px; }
+}

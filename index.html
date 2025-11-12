@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AvtoMarket - Mashina sotib olish</title>
+<link rel="stylesheet" href="main.css">
+<meta name="description" content="AvtoMarket — zamonaviy mashina sotib olish sayti.">
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header">
+  <div class="wrap header-row">
+    <a href="#top" class="brand">
+      <span>Avto<span class="accent">Market</span></span>
+    </a>
+    <nav class="nav" id="nav">
+      <a href="#cars">Mashinalar</a>
+      <a href="#contact">Aloqa</a>
+      <button class="btn small outline" id="open-buy">Mashina sotib olish</button>
+    </nav>
+    <button class="nav-toggle" id="nav-toggle">☰</button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="hero-bg"></div>
+  <div class="wrap hero-inner">
+    <div class="hero-left">
+      <h1>Orzuingizdagi mashinani toping</h1>
+      <p class="lead">AvtoMarket — eng yaxshi avtomobillar katalogi, qulay narxlar va tezkor online so‘rovlar.</p>
+      <div class="hero-cta">
+        <a href="#cars" class="btn large">Mashinalarimiz</a>
+        <button class="btn large outline" id="hero-buy">Sotib olish</button>
+      </div>
+    </div>
+    <div class="hero-right">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQN_4e1fh-r2QqWnTYf9eFfD4_qcKsOHMPXpw&s" alt="Avtomobil" class="hero-photo">
+    </div>
+  </div>
+</section>
+
+<!-- CARS -->
+<section id="cars" class="section">
+  <div class="wrap">
+    <h2 class="section-title">Mashinalar katalogi</h2>
+    <p class="section-sub">Eng yangi avtomobillarni tanlang va online so‘rov yuboring.</p>
+    <div class="grid cars-grid">
+      <article class="card car">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTC3p8tHgkjKWjaG2gyZDzHKAyOgzKXJpplDw&s" alt="Toyota Camry">
+        <h3>Toyota Camry</h3>
+        <p class="muted">2022 yil, Narxi: $25,000</p>
+        <button class="btn tiny buy-btn">Sotib olish</button>
+      </article>
+      <article class="card car">
+        <img src="https://www.motormatch.com/uploads/p90331850-highres-the-bmw-x5-m50d.jpg" alt="BMW X5">
+        <h3>BMW X5</h3>
+        <p class="muted">2021 yil, Narxi: $45,000</p>
+        <button class="btn tiny buy-btn">Sotib olish</button>
+      </article>
+      <article class="card car">
+        <img src="https://static.avangard-mb-spb.ru/storage/images/1920x1080/life/a08f6907-b77e-11ef-bac3-00155d0c040c/img_03438840.jpg?id=3592551932" alt="Mercedes-Benz GLC">
+        <h3>Mercedes-Benz GLC</h3>
+        <p class="muted">2022 yil, Narxi: $50,000</p>
+        <button class="btn tiny buy-btn">Sotib olish</button>
+      </article>
+      <article class="card car">
+        <img src="https://frankfurt.apollo.olxcdn.com/v1/files/5iws5orv7b5y-UZ/image;s=2000x1500" alt="Audi Q7">
+        <h3>Audi Q7</h3>
+        <p class="muted">2021 yil, Narxi: $55,000</p>
+        <button class="btn tiny buy-btn">Sotib olish</button>
+      </article>
+        <article class="card car">
+        <img src="data:image/jpeg;base64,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" alt="Audi Q7">
+        <h3>Bugatti</h3>
+        <p class="muted">2023 yil, Narxi: $55,000</p>
+        <button class="btn tiny buy-btn">Sotib olish</button>
+      </article>
+        <article class="card car">
+        <img src="https://frankfurt.apollo.olxcdn.com/v1/files/5iws5orv7b5y-UZ/image;s=2000x1500" alt="Audi Q7">
+        <h3>Audi Q7</h3>
+        <p class="muted">2024 yil, Narxi: $55,000</p>
+        <button class="btn tiny buy-btn">Sotib olish</button>
+      </article>
+        <article class="card car">
+        <img src="https://storage.kun.uz/source/1/NI3_-Cxtr1ry7xsORWAU-I_U8xfIu-qU.jpg" alt="Audi Q7">
+        <h3>Jeep</h3>
+        <p class="muted">2022 yil, Narxi: $55,000</p>
+        <button class="btn tiny buy-btn">Sotib olish</button>
+      </article>
+        <article class="card car">
+        <img src="https://audi-minsk.by/wp-content/uploads/2025/09/audi_q8_1920x1080-optimized.jpg" alt="Audi Q7">
+        <h3>Audi</h3>
+        <p class="muted">2020 yil, Narxi: $55,000</p>
+        <button class="btn tiny buy-btn">Sotib olish</button>
+      </article>
+        <article class="card car">
+        <img src="https://storage.kun.uz/source/7/fUl8lnojjR1z71zI3P9t_q1gCflnmkku.jpeg" alt="Audi Q7">
+        <h3>Audi Q7</h3>
+        <p class="muted">2021 yil, Narxi: $55,000</p>
+        <button class="btn tiny buy-btn">Sotib olish</button>
+      </article>
+        <article class="card car">
+        <img src="https://www.gazeta.uz/media/img/2024/12/S2kFb117352920149371_b.jpg" alt="Audi Q7">
+        <h3>BMW M5</h3>
+        <p class="muted">2025 yil, Narxi: $55,000</p>
+        <button class="btn tiny buy-btn">Sotib olish</button>
+      </article>
+        <article class="card car">
+        <img src="https://storage.kun.uz/source/6/wN1f0feaibvvg-oqMlUlj9hPF1V5UA3r.jpg" alt="Audi Q7">
+        <h3>Tesla</h3>
+        <p class="muted">2021 yil, Narxi: $55,000</p>
+        <button class="btn tiny buy-btn">Sotib olish</button>
+      </article>
+        <article class="card car">
+        <img src="https://storage.kun.uz/source/98556a4d-1.jpg" alt="Audi Q7">
+        <h3>Lomborgihini URUS</h3>
+        <p class="muted">2024 yil, Narxi: $55,000</p>
+        <button class="btn tiny buy-btn">Sotib olish</button>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section alt contact-section">
+  <div class="wrap">
+    <h2 class="section-title">Onlayn so‘rov yuborish</h2>
+    <p class="muted">Mashina sotib olish uchun quyidagi shaklni to‘ldiring.</p>
+    <form id="buy-form" class="form" onsubmit="event.preventDefault(); handleBuy();">
+      <label>Ism va familiya<input id="b_name" type="text" required></label>
+      <label>Telefon<input id="b_phone" type="tel" required></label>
+      <label>Mashina
+        <select id="b_car" required>
+          <option value="">Tanlang —</option>
+          <option>Toyota Camry</option>
+          <option>BMW X5</option>
+          <option>Mercedes-Benz GLC</option>
+          <option>Audi Q7</option>
+          <option>Bugatti</option>
+          <option>Mersadez-BENZ</option>
+          <option>Jeep</option>
+          <option>BMW M5</option>
+          <option>TESLA</option>
+          <option>Lomborgihini URUS</option>
+        </select>
+      </label>
+      <div class="form-actions"><button class="btn" type="submit">Yuborish</button><button class="btn outline" type="reset">Tozalash</button></div>
+      <div id="buy-feedback" class="form-feedback"></div>
+    </form>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <p>© <span id="year"></span> AvtoMarket</p>
+    <p class="muted tiny">Barcha huquqlar himoyalangan.</p>
+    <h1>Bizlarda Avtomabillar arzon va ishionchli</h1>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
